@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Data
+data/raw/
+data/processed/*.csv
+data/processed/*.npy
+data/models/*.pkl
+data/embeddings/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.cursor/
+
+# Environment
+.env
+.env.local
+
+# Node
+node_modules/
+dist/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# Model outputs
+outputs/
+checkpoints/

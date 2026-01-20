@@ -1,0 +1,30 @@
+# Web Framework
+flask==3.1.0
+flask-cors==5.0.0
+flask-sqlalchemy==3.1.1
+
+# Data Processing
+pandas==2.2.3
+numpy==2.1.3
+
+# Machine Learning
+scikit-learn==1.5.2
+scipy==1.13.1
+
+# NLP
+nltk==3.9.1
+
+# Database
+sqlalchemy==2.0.36
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.32.3
+
+# Evaluation
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Optional: Deep Learning (uncomment if needed)
+# torch==2.5.1
+# transformers==4.46.3
